@@ -23,8 +23,8 @@ const Experience = ({ refer }) => {
       ],
     },
     {
-      month: "Since",
-      year: "2024",
+      month: "2024 –",
+      year: "Now",
       title: "Senior Applications Engineer at C3 AI/ Fractal",
       description:
         "As a Senior Applications Engineer at C3 AI, I played a key role in the development and maintenance of the UI component library for C3 AI's enterprise AI platform, which supports industries across various verticals. I led the design and implementation of UI components, ensuring they met performance, scalability, and accessibility standards. I also contributed to backend development using Python, ensuring seamless integration with the frontend. In addition to writing clean, reusable code, I led technical design discussions, mentored junior engineers, and ensured that all code met industry best practices. My work at C3 AI has allowed me to apply my full stack expertise to solve complex challenges in the AI space.",
