@@ -53,19 +53,19 @@ export const portfolioData = {
   // Experience Timeline
   experience: [
     {
+      duration: "May 2026",
+      year: "2026",
+      title: "Cliff Recruiter Suite at Cliff Services Inc.",
+      description: "Building the Cliff Recruiter Suite, an internal web app for Cliff Services Inc. that bundles two recruiter tools. Resume Parsing takes a resume plus a job description and returns an LLM-backed fit score, rating, review, skill match and AI-generated-content signal. Report Generation builds the Ceipal submissions report from the live Ceipal APIs or uploaded exports and downloads a formatted .xlsx. The frontend is React + Vite + TypeScript, with Firebase Auth and Cloud Functions behind it holding every secret server-side."
+    },
+    {
       duration: "March",
       year: "2026",
       title: "Ambulance Tracker - Fast-Moving Traffic & Challan Dispatch",
       description: "A dash-mounted, battery-powered Raspberry Pi and camera rig built for fast-moving traffic. It watches the road ahead, detects approaching ambulances on-device from the live camera feed, and flags vehicles blocking the ambulance's path so a challan can be dispatched against them. Inference runs on the device itself, so tracking keeps working with no network signal. Built and road-tested as a working hardware prototype on a live freeway run, not just on recorded footage."
     },
     {
-      duration: "Aug 2025 – Present",
-      year: "2025",
-      title: "Cliff Recruiter Suite at Cliff Services Inc.",
-      description: "Building the Cliff Recruiter Suite, an internal web app for Cliff Services Inc. that bundles two recruiter tools. Resume Parsing takes a resume plus a job description and returns an LLM-backed fit score, rating, review, skill match and AI-generated-content signal. Report Generation builds the Ceipal submissions report from the live Ceipal APIs or uploaded exports and downloads a formatted .xlsx. The frontend is React + Vite + TypeScript, with Firebase Auth and Cloud Functions behind it holding every secret server-side."
-    },
-    {
-      duration: "2.5 Years",
+      duration: "2024 – Present",
       year: "2024",
       title: "Senior Applications Engineer at C3 AI / Fractal",
       description: "Key role in development and maintenance of UI component library for C3 AI's enterprise AI platform. Led design and implementation of UI components ensuring performance, scalability, and accessibility. Contributed to backend development using Python. Led technical design discussions and mentored junior engineers."
