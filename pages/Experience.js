@@ -4,6 +4,13 @@ import { BsChevronLeft, BsChevronRight } from "react-icons/bs";
 const Experience = ({ refer }) => {
   const timelineData = [
     {
+      month: "May",
+      year: "2026",
+      title: "Cliff Recruiter Suite at Cliff Services Inc.",
+      description:
+        "Building the Cliff Recruiter Suite, an internal web app for Cliff Services Inc. that bundles two recruiter tools. Resume Parsing takes a resume plus a job description and returns an LLM-backed fit score, rating, review, skill match and AI-generated-content signal. Report Generation builds the Ceipal submissions report from the live Ceipal APIs or uploaded exports and downloads a formatted .xlsx. The frontend is React + Vite + TypeScript, with Firebase Auth and Cloud Functions behind it holding every secret server-side.",
+    },
+    {
       month: "March",
       year: "2026",
       title: "Ambulance Tracker - Fast-Moving Traffic & Challan Dispatch",
@@ -16,14 +23,7 @@ const Experience = ({ refer }) => {
       ],
     },
     {
-      month: "Aug – Now",
-      year: "2025",
-      title: "Cliff Recruiter Suite at Cliff Services Inc.",
-      description:
-        "Building the Cliff Recruiter Suite, an internal web app for Cliff Services Inc. that bundles two recruiter tools. Resume Parsing takes a resume plus a job description and returns an LLM-backed fit score, rating, review, skill match and AI-generated-content signal. Report Generation builds the Ceipal submissions report from the live Ceipal APIs or uploaded exports and downloads a formatted .xlsx. The frontend is React + Vite + TypeScript, with Firebase Auth and Cloud Functions behind it holding every secret server-side.",
-    },
-    {
-      month: "2.5 Years",
+      month: "Since",
       year: "2024",
       title: "Senior Applications Engineer at C3 AI/ Fractal",
       description:

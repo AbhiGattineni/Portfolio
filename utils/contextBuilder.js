@@ -146,7 +146,7 @@ export function buildContext(question, maxSections = 4) {
     // General question - include brief overview of each section
     contexts.push(buildAboutContext());
     contexts.push(buildSkillsContext());
-    contexts.push(`[Experience Summary] ${portfolioData.experience.length} positions including: Ambulance Tracker (March 2026), Cliff Recruiter Suite at Cliff Services (Aug 2025 – present), Senior Applications Engineer at C3 AI/Fractal (2.5 years), Software Engineer at Wells Fargo, 4 years at Cyient Ltd.`);
+    contexts.push(`[Experience Summary] ${portfolioData.experience.length} positions including: Cliff Recruiter Suite at Cliff Services (May 2026), Ambulance Tracker (March 2026), Senior Applications Engineer at C3 AI/Fractal (2024 – present), Software Engineer at Wells Fargo, 4 years at Cyient Ltd.`);
     contexts.push(`[Projects Summary] Key projects: Indimitra B2B E-commerce, GuestsMenu event platform, Cliff Recruiter Suite, Word Highlighter Chrome Extension, POS System, QR Menu Scanner.`);
   } else {
     // Add relevant sections up to maxSections
