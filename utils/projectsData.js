@@ -93,6 +93,46 @@ export const projects = [
     github: "https://github.com/AbhiGattineni/Cliff-Recruiter-Suite",
   },
   {
+    id: "ambulance-tracking",
+    title: "Ambulance Tracker",
+    type: "Edge AI / Computer Vision",
+    icon: "🚑",
+    summary:
+      "Dash-mounted Raspberry Pi and camera rig that tracks ambulances in fast-moving traffic and flags blocking vehicles for challan dispatch.",
+    description:
+      "A dash-mounted, battery-powered Raspberry Pi and camera rig built for fast-moving traffic. It watches the road ahead, detects approaching ambulances on-device from the live camera feed, and flags vehicles blocking the ambulance's path so a challan can be dispatched against them. Inference runs on the device itself, so tracking keeps working with no network signal. Built and road-tested as a working hardware prototype on a live freeway run, not just on recorded footage.",
+    highlights: [
+      "Raspberry Pi paired with a Pi Camera Module on a laser-cut acrylic windshield mount",
+      "Runs off a 7.4V Li-ion battery pack, so the whole unit is untethered from the car",
+      "Detects ambulances on-device from the live road feed, with no cloud round-trip",
+      "Flags vehicles blocking the ambulance's path for challan dispatch",
+      "Road-tested in a moving vehicle on the freeway, not just on recorded footage",
+    ],
+    technologies: [
+      "Raspberry Pi",
+      "Computer Vision",
+      "Python",
+      "OpenCV",
+      "Edge AI",
+      "IoT",
+    ],
+    images: [
+      {
+        src: "/ambulance-windshield.jpg",
+        alt: "Raspberry Pi and camera rig mounted against the windshield during a freeway drive",
+      },
+      {
+        src: "/ambulance-dashboard.jpg",
+        alt: "The battery-powered Raspberry Pi stack sitting on the dashboard, camera facing the road",
+      },
+      {
+        src: "/ambulance-camera.jpg",
+        alt: "Close-up of the Pi Camera Module and its 5MP lens on the acrylic mount",
+      },
+    ],
+    link: "https://www.anddhengroup.com/ass/ambulance",
+  },
+  {
     id: "word-highlighter",
     title: "Word Highlighter",
     type: "Chrome Extension",
