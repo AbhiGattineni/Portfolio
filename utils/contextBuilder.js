@@ -13,7 +13,7 @@ const sectionKeywords = {
   skills: ['skill', 'technology', 'tech', 'stack', 'know', 'proficient', 'expertise', 'programming', 'language', 'framework', 'react', 'node', 'python', 'javascript', 'css', 'aws', 'database', 'sql', 'api', 'django', 'fastapi', 'graphql'],
   experience: ['experience', 'work', 'job', 'company', 'companies', 'worked', 'position', 'role', 'career', 'c3', 'wells', 'fargo', 'cyient', 'fractal', 'startup', 'wheelz', 'ambulance', 'challan', 'tracker', 'cliff'],
   education: ['education', 'degree', 'university', 'college', 'school', 'study', 'studied', 'csulb', 'bachelor', 'master', 'gpa'],
-  projects: ['project', 'built', 'created', 'developed', 'portfolio', 'work', 'product', 'app', 'website', 'chrome', 'extension', 'pos', 'indimitra', 'qr', 'menu', 'guestsmenu', 'cliff', 'recruiter', 'raspberry', 'pi', 'computer vision', 'iot'],
+  projects: ['project', 'built', 'created', 'developed', 'portfolio', 'work', 'product', 'app', 'website', 'chrome', 'extension', 'pos', 'indimitra', 'qr', 'menu', 'guestsmenu', 'cliff', 'recruiter', 'raspberry', 'pi', 'computer vision', 'iot', 'anddhen'],
   contact: ['contact', 'reach', 'connect', 'hire', 'freelance', 'available', 'opportunity', 'linkedin', 'social', 'facebook', 'instagram']
 };
 
