@@ -133,6 +133,24 @@ export const projects = [
     link: "https://www.anddhengroup.com/ass/ambulance",
   },
   {
+    id: "anddhen-group",
+    title: "Anddhen Group",
+    type: "Multi-Division Business Platform",
+    icon: "🏢",
+    summary:
+      "Web platform for Anddhen Group spanning its software, consulting, marketing, travel, investment, NRI services, and philanthropy divisions.",
+    description:
+      "Web platform and business portal for Anddhen Group, a diversified parent company operating seven divisions across software services, consulting, marketing, travel, trading & investment, NRI services, and philanthropy. Built to showcase each subsidiary under one unified site alongside internal business workflows, client portals, and product pages such as Anddhen Software Services.",
+    highlights: [
+      "Unified multi-division web platform covering seven subsidiaries under one brand",
+      "Dedicated service pages for Marketing, Consulting, Software, Philanthropy, Travel, Investment, and NRI Services",
+      "Hosts live product demos and portals under Anddhen Software Services",
+      "Built with responsive web design, user login flows, and contact/inquiry integrations",
+    ],
+    technologies: ["React", "Node.js", "MongoDB", "Full Stack", "Responsive Web"],
+    link: "https://www.anddhengroup.com/",
+  },
+  {
     id: "word-highlighter",
     title: "Word Highlighter",
     type: "Chrome Extension",
