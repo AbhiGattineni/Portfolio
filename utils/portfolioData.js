@@ -83,6 +83,12 @@ export const portfolioData = {
       description: "Master's degree in Computer Science with 3.5/4.0 GPA. Coursework in machine learning, cloud computing, and distributed systems. Built cloud-based application for real-time data analysis and developed data mining algorithms."
     },
     {
+      duration: "2021",
+      year: "2021",
+      title: "Anddhen Group",
+      description: "Developed internal business management solutions at Anddhen Group using React, Node.js, and MongoDB to streamline operations and automate key workflows."
+    },
+    {
       duration: "2 Years",
       year: "2019",
       title: "Wheelz4Wash - Startup",
